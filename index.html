@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Nuestro Año 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #ffd1dc, #ffe6f0);
+}
+
+/* LOGIN */
+#login {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.login-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #ff5e99;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* CONTENIDO */
+#contenido {
+    display: none;
+    padding: 30px;
+}
+
+.seccion {
+    background: white;
+    margin: 30px 0;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h2 {
+    color: #ff5e99;
+    text-align: center;
+}
+
+/* CARTA FLOTANTE */
+.carta {
+    animation: flotar 4s ease-in-out infinite;
+    text-align: center;
+}
+
+@keyframes flotar {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+/* FOTOS */
+.fotos {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.foto {
+    width: 250px;
+    border-radius: 15px;
+}
+
+/* ===== ESTILO CANCIONES ===== */
+.cancion {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background: #fff5fb;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.portada {
+    width: 150px;
+    text-align: center;
+}
+
+.portada img {
+    width: 150px;
+    border-radius: 15px;
+}
+
+.spotify {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #1DB954;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.letra {
+    flex: 1;
+    padding: 10px 5px;
+    background: transparent;
+    border: none;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+
+.titulo-cancion {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    letter-spacing: 0.5px;
+}
+
+.final {
+  margin-top: 60px;
+  padding: 30px;
+  background: #fff0f5;
+  border-radius: 25px;
+  text-align: center;
+}
+
+.fin-titulo {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.fin-texto {
+  font-size: 16px;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+.fin-cierre {
+  margin-top: 30px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+    <div class="login-box">
+        <h2>💖 Bienvenida 💖</h2>
+        <input type="text" placeholder="Tu nombre">
+        <input type="password" id="password" placeholder="Contraseña">
+        <button onclick="entrar()">Entrar</button>
+    </div>
+</div>
+
+<!-- CONTENIDO -->
+<div id="contenido">
+
+    <!-- CARTA -->
+    <div class="seccion carta">
+        <h2>Para ti, mi amor 💌</h2>
+        <p>
+            <div class="carta-principal">
+    <p>Hola, mi amor. Hoy te escribo esta última carta del año. La vdd no sé por dónde empezar, porque te quiero decir tanto y tampoco quiero que sea eterna, pero espero que te guste mucho. Te amo y te escribo esto con el corazón ♥️</p>
+
+    <p>Amor, quiero empezar agradeciéndote, agradeciéndote porque estás en mi vida. De verdad, mi amor, muchas gracias. Este año empezó muy mal, la vdd ni meta tenía y me sentía perdido, hasta que tú te convertiste en mi primera meta este año. Luego ya llegaste tú nuevamente a mi vida y todo despegó.</p>
+
+    <p>Gracias a ti he madurado en muchas cosas, he aprendido tanto de ti y, de verdad, gracias. Gracias por estar, por amarme, por cuidarme, por hacerme feliz, por estar cuando lo necesito, por llenarme, por darme tanta paz. En pocas palabras, gracias por estar en mi vida, no sabes el bien que me haces.</p>
+
+    <p>Este año sin ti no hubiera sido el mismo y, si me pongo a pensar, ha sido uno de los años en los que más cosas “malas” me han pasado, pero gracias a ti esas cosas malas las he podido superar y, en vez de recordar este año como un mal año, lo recuerdo como uno de los mejores años de mi vida, porque conocí y crecí con el amor de mi vida, con la persona que quiero todo y que más amo. <strong>TE AMOOO</strong>, nena, y gracias por todo el bien que le haces a mi vida ♥️</p>
+
+    <p>Ahora quiero seguir contigo. Amor, quiero que empieces recordando principios de año, las expectativas, metas y los miedos que tenías para este año. Quizás eran muchas o quizás eran muy pocas, yo no lo sé, pero estoy seguro de que muchas de tus metas no las cumpliste, o quizás sí casi todas, pero no todas.</p>
+
+    <p>Y ¿por qué quiero que recuerdes esto? Porque ya estás aquí, ya pasó un año más y va a iniciar uno nuevo, con nuevos retos, en un nuevo grado y con nuevos miedos. Tal vez no cumpliste todas tus metas, pero estoy seguro de que lograste muchas cosas que ni te imaginabas.</p>
+
+    <p>Yo te he visto crecer como persona este año, crecer académicamente, superar miedos, intentar cosas nuevas. Amor, eres una niña muy capaz, valiente, con metas y sueños que vas a cumplir. Eres una niña increíble y te admiro muchísimo (y especialmente especial, jajajaja, mentira… te amooo).</p>
+
+    <p>También quiero que recuerdes la gran persona que eres. Eres una niña espectacular, con un corazón muy lindo, aunque te falten tornillos JAJAJA. Eres una gran hija, hermana, amiga y novia. Jamás cambies eso, mi amor.</p>
+
+    <p>Te deseo lo mejor para este nuevo año. Que Dios te guíe y te cuide siempre, que cumplas todas tus metas y que superes todos tus miedos. Recuerda que tienes a un mocoso que te ama con todo su corazón y que siempre va a estar para ti, pase lo que pase ♥️</p>
+
+    <p><strong>TE AMOOO</strong> con todo mi corazón, nena. Gracias por hacer este año tan especial. Este año tiene que ser nuestro y, primero Dios, todo saldrá bien ♥️🫶🏼♥️</p>
+</div>
+
+        </p>
+    </div>
+
+    <!-- CAMPING -->
+    <div class="seccion">
+        <h2>Camping Day 🏕️</h2>
+        <p>
+Mi amor, aquí apenas llevábamos unos meses desde que volvimos a hablar. Aún recuerdo ese día con mucho cariño, más que todo porque fue la primera vez que nos vimos afuera del colegio. Recuerdo que ibas muy linda ese día, me recuerdo de tus calcetas que tenían como manitas y se agarraban entre sí jsjsj. Recuerdo que te llevaste mi suéter ese día. Logramos estar bastante tiempo juntos y es un recuerdo que jamás voy a olvidar. Cada vez que voy a Monte Sion recuerdo esos lugares y lo bien que me lo pasé sabiendo que estaba contigo 💘
+        </p>
+        <div class="fotos">
+            <img src="fotos/camping1.jpg.jpeg" class="foto">
+            <img src="fotos/camping2.jpg.jpeg" class="foto">
+            <img src="fotos/camping3.jpg.jpeg" class="foto">
+        </div>
+    </div>
+
+    <!-- PRIMERA SALIDA -->
+    <div class="seccion">
+        <h2>Nuestra primera salida 🏫</h2>
+        <p>
+Nena, esta es mi salida favorita. Ese día estabas muy hermosa, o sea, siempre lo estás, pero ese día te mirabas demasiado linda. Recuerdo que salí muy feliz porque pasé todo el día con el amor de mi vida. Hicimos de todo y me la pasé increíble contigo. Fue nuestra primera salida oficialmente y es uno de los mejores días de mi vida, un día que guardo en mi corazón con muchísimo cariño 💘
+        </p>
+        <div class="fotos">
+            <img src="fotos/salida1.jpg.jpeg" class="foto">
+            <img src="fotos/salida2.jpg.jpeg" class="foto">
+            <img src="fotos/salida3.jpg.jpeg" class="foto">
+        </div>
+    </div>
+
+    <!-- CUMPLE -->
+    <div class="seccion">
+        <h2>Mi cumpleaños 🎂</h2>
+        <p>
+Ay, mi amor, qué decir de este día. Gracias por hacer que mi cumpleaños fuera el mejor. El mejor regalo fue saber que estabas conmigo. Gracias por el regalote, por la salida, por ese recuerdo tan lindo que siempre voy a cuidar. Gracias por estar a mi lado y por hacer este año tan especial 💖
+        </p>
+        <div class="fotos">
+            <img src="fotos/cumple1.jpg.jpeg" class="foto">
+            <img src="fotos/cumple2.jpg.jpeg" class="foto">
+            <img src="fotos/cumple3.jpg.jpeg" class="foto">
+        </div>
+    </div>
+
+    
+
+    <!-- ===== CANCIONES ===== -->
+    
+    <div class="seccion">
+    <h2>Las canciones que te dediqué este año 🎶</h2>
+
+    <!-- 1. Si hubiera forma -->
+    <div class="cancion">
+        <div class="portada">
+            <img src="portadas/Sihubieraforma.jfif" alt="Si hubiera forma">
+            <a href="https://open.spotify.com/intl-es/track/2CuCP3WsAMJDzHAZgocCya?si=bf892353fb30437c" target="_blank" class="spotify">Escuchar en Spotify 🎧</a>
+        </div>
+       <div class="letra">
+    <h3 class="titulo-cancion">Si hubiera forma</h2>
+
+     <p>Si hubiera forma de darte mi vida, yo te la daba. No me importaría,</p> 
+     <p>sé que no puedo regalarte mi vida,</p> 
+     <p>pero puedo amarte más cada día.</p>
+
+</div>
+
+    </div>
+
+    <!-- 2. Mil vidas -->
+    <div class="cancion">
+        <div class="portada">
+            <img src="portadas/milvidas.jfif" alt="Mil vidas">
+            <a href="https://open.spotify.com/intl-es/track/4mIlk7LzrD260sNOY4hbtS?si=18719db3308e4251" target="_blank" class="spotify">Escuchar en Spotify 🎧</a>
+        </div>
+        <div class="letra">
+    <h3 class="titulo-cancion">Mil vidas</h2>
+
+     <p>Pa' no verte lo linda, tienen que estar ciego'</p>
+     <p>Y por ese cuerpo, mami, me la juego</p>
+     <p>Tú no ere' top cien, mami tú eres top ten
+        Ten lo que tú pidas, ten, ten</p>
+     <p>Tú no tienes compe
+        Que no le tiren, que no le ronquen</p>
+     <p>Porque tú ere' especial, imposible de no mirar</p>
+     <p>Eres tan fácil de querer y tan difícil de olvidar</p>
+     <p>Esto que siento no es normal
+        Tú lograste la real</p>
+
+
+    </div>
+
+    </div>
+
+    <!-- 3. Arrullo De Estrellas -->
+    <div class="cancion">
+        <div class="portada">
+            <img src="portadas/arrullodeestrellas.jfif" alt="Mil vidas">
+            <a href="https://open.spotify.com/intl-es/track/1p4rYrxjVkj6v2eMzRhLfA?si=5db0eafbaf10407b" target="_blank" class="spotify">Escuchar en Spotify 🎧</a>
+        </div>
+        <div class="letra">
+    <h3 class="titulo-cancion">Arrullo De Estrellas</h2>
+
+     <p>Es que no hay nadie como tú</p>
+     <p>Que me haga sentir sentir así</p>
+     <p>En un arrullo de estrellas</p>
+     <p>Te lo digo desde el alma</p>
+     <p>Y con el corazón abierto</p>
+
+
+    </div>
+
+        </div>
+
+    <!-- 4.Te quiero  -->
+    <div class="cancion">
+        <div class="portada">
+            <img src="portadas/tequiero.jfif" alt="Mil vidas">
+            <a href="https://open.spotify.com/track/6tu2FHuKL9C8pwNrityweQ?si=cf832a5f9f034ccb" target="_blank" class="spotify">Escuchar en Spotify 🎧</a>
+        </div>
+        <div class="letra">
+    <h3 class="titulo-cancion">Te quiero</h2>
+
+     <p>No, no, no, ya no me llores</p>
+     <p>No me vayas a hacer llorar a mí</p>
+     <p>Dame, dame tu mano
+        Inténtalo, mi niña, quiero verte reír</p>
+     <p>Te quiero, te quiero, te quiero</p>
+     <p>Y no hago otra cosa que pensar en ti</p>
+
+    </div>
+
+
+        </div>
+
+    <!-- 5. Piel canela -->
+    <div class="cancion">
+        <div class="portada">
+            <img src="portadas/pielcanela.jfif" alt="Mil vidas">
+            <a href="https://open.spotify.com/track/7qBT9qcbtkLqrfm9LiTNB4?si=11b9551f81ac4f18" target="_blank" class="spotify">Escuchar en Spotify 🎧</a>
+        </div>
+        <div class="letra">
+    <h3 class="titulo-cancion">Piel Canela</h2>
+
+     <p>Que se quede el infinito sin estrellas
+        O que pierda el ancho mar su inmensidad
+        Pero el negro de tus ojos que no muera
+        Y el canela de tu piel se quede igual </p>
+     <p>Si perdiera el arcoíris su belleza
+        Y las flores su perfume y su color
+        No sería tan inmensa mi tristeza
+        Como aquella de quedarme sin tu amor </p> 
+     <p>Me importas tú, y tú, y tú</p>
+     <p>Y solamente tú, y tú, y tú</p>
+     <p>Me importas tú, y tú, y tú</p>
+     <p>Y nadie más que tú</p>
+
+    </div>
+
+
+        </div>
+
+    <!-- 6. Tu geografia -->
+    <div class="cancion">
+        <div class="portada">
+            <img src="portadas/tugeografia.jfif" alt="Mil vidas">
+            <a href="https://open.spotify.com/track/12uCHNPDQSDLMLVtz0zfEw?si=afbe8e20f0774299" target="_blank" class="spotify">Escuchar en Spotify 🎧</a>
+        </div>
+        <div class="letra">
+    <h3 class="titulo-cancion">Te Geografia</h2>
+
+     <p>Dame un beso, dame ya, que yo te quiero descubrir </p>
+     <p>Que este mundo estuvo hecho</p>
+     <p>Que este mundo estuvo hecho</p>
+     <p>Dame un beso, dame ya, que yo te quiero descubrir</p>
+     <p>Que este mundo estuvo hecho para vos y para mi</p>
+
+    </div>
+
+        </div>
+
+    <!-- 7. San lucas -->
+    <div class="cancion">
+        <div class="portada">
+            <img src="portadas/sanlucas.jfif" alt="Mil vidas">
+            <a href="https://open.spotify.com/track/75UMtPC77vqKRwfSuYuNPO?si=e3b876273d534049" target="_blank" class="spotify">Escuchar en Spotify 🎧</a>
+        </div>
+        <div class="letra">
+    <h3 class="titulo-cancion">San Lucas</h2>
+
+    <p> Quiero desnudar tu alma y dedicarle una canción
+        Darle todo mi cariño y entregarle mi amor </p>
+
+    </div>
+
+
+        </div>
+
+    <!-- 8. Contigo -->
+    <div class="cancion">
+        <div class="portada">
+           <img src="portadas/contigo.jfif" alt="Mil vidas">
+            <a href="https://open.spotify.com/track/2H2cizjbV5P9ZJZqSDQAmE?si=a748076a5f0b4452" target="_blank" class="spotify">Escuchar en Spotify 🎧</a>
+        </div>
+        <div class="letra">
+    <h3 class="titulo-cancion">Contigo</h2>
+
+    <p> Ojos fieles tu mirada
+        Que me pierdo en tus pestañas
+        Tan sencilla y no arreglada
+        Enamoras con tus mañas.</p>
+
+    <p>Te doy mi esfuerzo y mis ganas
+       Para que tú nunca te vayas
+       Para que tú nunca te vayas</p>
+
+    </div>
+
+
+        </div>
+
+    <!-- 9. La mujer perfecta -->
+    <div class="cancion">
+        <div class="portada">
+            <img src="portadas/lamujerperfecta.jfif" alt="Mil vidas">
+            <a href="https://open.spotify.com/track/5XR1WyZ0uOSHRNhP85QxT4?si=92c58145651e41a9" target="_blank" class="spotify">Escuchar en Spotify 🎧</a>
+        </div>
+        <div class="letra">
+    <h3 class="titulo-cancion">La mujer perfecta</h2>
+
+    <p>Quiero que aparezca
+    Y presumirla a mis amigos como la primera
+    Que me robo, el corazón
+    Oh no no no no Oh.</p>
+
+    <p>Déjame contarte que te sueño oh oh oh
+    La mujer perfecta para mi.</p>
+
+    </div>
+
+
+        </div>
+
+    <!-- 10. Nomas tu -->
+    <div class="cancion">
+        <div class="portada">
+            <img src="portadas/nomastu.jpg" alt="Mil vidas">
+            <a href="https://open.spotify.com/track/2QOWWawJs7RLfttH4BXPXa?si=de42e721cc414150" target="_blank" class="spotify">Escuchar en Spotify 🎧</a>
+        </div>
+        <div class="letra">
+    <h3 class="titulo-cancion">Nomas tu</h2>
+
+    <p></p>Es que tú, conviertes un día malo en bueno
+    Y mi corazón entero</p>
+    
+    <p>solamente piensa en ti
+    Es que tú, me sacas lo malo por dentro
+    El antídoto de mi veneno eres tú</p>
+
+
+
+    
+    </div>
+
+
+        </div>
+
+</div>
+
+    <!-- ===== FINAL ===== -->
+<div class="final">
+  <h2 class="fin-titulo">Gracias por este año ❤️</h2>
+
+  <p class="fin-texto">
+    Te quiero dedicar estas últimas dos canciones, espero te gusten mucho
+    y que te haya gustado mi detalle.  
+    Te amooo con todo mi corazón y gracias por tan buen año a tu lado.  
+    Te amooo nena ♥️
+  </p>
+
+  <!-- CANCIÓN FINAL 1 -->
+  <div class="cancion">
+    <div class="portada">
+      <img src="portadas/contigo.jfif">
+      <a href="https://open.spotify.com/intl-es/track/75v65UxUhE7UedJhalHLvn?si=9c708e7a72ca4327" target="_blank" class="spotify">
+        Escuchar en Spotify
+      </a>
+    </div>
+
+    <div class="letra">
+      <h3 class="titulo-cancion">Cada ves mas</h3>
+    <p>Contigo el mar cambia de color
+      La luna ahora es mi reloj</p>
+
+    <p>Los cuadros de arte se mueven
+      Ya no se ocupa que las plantas se rieguen</p>
+
+    <p>Ahora un beso tuyo es medicina
+       Tu mirada ahora es vitamina D
+       Y yo vuelvo a caer
+       Volver a caer a tus pies</p>
+    </div>
+  </div>
+
+  <!-- CANCIÓN FINAL 2 -->
+  <div class="cancion">
+    <div class="portada">
+      <img src="portadas/contigo.jfif">
+      <a href="https://open.spotify.com/intl-es/track/5SGqolIZjFPbxfcpLnJ2v6?si=5864f14a7713431c" target="_blank" class="spotify">
+        Escuchar en Spotify
+      </a>
+    </div>
+
+    <div class="letra">
+      <h3 class="titulo-cancion">Concidencia</h3>
+
+        <p>Que me dices tengo miedo</p>
+     <p>Te lo juro te entiendo pero lo iremos construyendo</p>
+
+     <p>Ey! Y si en verdad tú quieres esto solo dímelo por ti todo lo arriesgo</p>
+     <p>Ey! Ey! No dudes de lo que yo siento</p>
+     <p>En un momento habrá arrepentimiento</p>
+     <p>Te mostrare que soy el hombre más atento, que te amo al cien por ciento</p>
+     <p>Y te daré detalles como estos</p>
+    </div>
+  </div>
+
+  <div class="fin-cierre">Fin ♥️</div>
+</div>
+
+
+
+<script>
+function entrar() {
+    if (document.getElementById("password").value === "1") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("contenido").style.display = "block";
+    } else {
+        alert("Contraseña incorrecta 😢");
+    }
+}
+</script>
+
+</body>
+</html>
